@@ -15,6 +15,6 @@ namespace Lab2.DataAccess
         }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-            => optionsBuilder.UseSqlServer("Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=C:\\Users\\Vitalya\\source\\repos\\Lab2.DataAccess\\Lab2.DataAccess\\CarDb.mdf;Integrated Security=True");
+            => optionsBuilder.UseSqlServer("Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=C:\\Users\\wot12\\source\\repos\\vitalijsvasiljevsv\\VP-Lab2-2026\\Lab2.DataAccess\\CarDb.mdf;Integrated Security=True");
     }
 }
